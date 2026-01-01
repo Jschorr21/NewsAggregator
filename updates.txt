@@ -1,0 +1,30 @@
+12-22-2025
+
+added agent switching and tool output descritpions
+right now its switching to news agent and then just stopping
+was also trying to fix openai.BadRequestError: Error code: 400 - {'error': {'message': "Item 'rs_05075ad6a6e47a7600694a10bafb3c8196bce6fe1f300a6370' of type 'reasoning' was provided without its required following item.", 'type': 'invalid_request_error', 'param': 'input', 'code': None}}
+but now cant get to work
+
+
+1-1-2026
+
+got newsletter backend working decent
+issues
+- still some old articles like about a year old
+- the web search queries are not super well defined, same format every time
+
+
+- the same newsletter displays in the ui multiple times for some reason
+
+
+TODO:
+- see how to make it quicker and less expensive, paste log into chat
+- see what the /search endpoint does
+- fix prompting so that it doesnt get old articles
+- search for online solutions for how to do web search like this
+
+
+leter
+- db
+- email
+- separate as news "cards"
